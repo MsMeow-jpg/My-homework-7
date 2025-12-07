@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+.demo-block {
+    background: lightblue;
+    padding: 10px;
+    margin: 5px 0;
+    border: 2px solid blue;
+}
+
+.demo-inline {
+    background: pink;
+    padding: 5px;
+    border: 2px solid red;
+}
+
+.flex-container {
+    display: flex;
+    gap: 10px;
+    background: #eee;
+    padding: 10px;
+    border: 1px solid #999;
+}
+
+.flex-item {
+    background: #caffbf;
+    padding: 10px;
+    border: 2px solid green;
+}
+
+.box1, .box2 {
+    width: 200px;
+    padding: 20px;
+    border: 5px solid black;
+    margin: 10px 0;
+}
+
+.box1 {
+    box-sizing: content-box;
+    background: #ffd6a5;
+}
+
+.box2 {
+    box-sizing: border-box;
+    background: #fdffb6;
+}

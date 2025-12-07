@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Positioning Elements - Demonstration</title>
+    <link rel="stylesheet" href="style6.css" />
+</head>
+<body>
+
+    <h1>Types of positioning in CSS</h1>
+
+    <div class="static-box">
+        <h2>Static (зand default)</h2>
+        <p>This is the standard position of elements in HTML. They are arranged sequentially in the flow of the document, are not offset, and have no special positioning. Text and blocks follow each other.</p>
+        <p>If you don't specify a position, the browser will use static. Most elements are static by default.</p>
+    </div>
+
+    <div class="relative-box">
+        <h2>Relative (relative positioning)</h2>
+        <p>The element is mapped to its original position in the document flow, but it can be moved away from this position using top, left, right, bottom.</p>
+        <p>In this example, the element is shifted to the right and down by 30 pixels. Important: The space the element occupies remains at its original position, so other elements are not shifted.</p>
+        <p>This is convenient when you want to make small shifts without disrupting the flow.</p>
+    </div>
+
+    <div class="container-absolute">
+        <h2>Absolute (absolute positioning)</h2>
+        <p>An element with absolute positioning falls out of the normal flow of the document and is positioned relative to the nearest positioned parent (i.e., an element with a position other than static).</p>
+        <p>In this example, the container has position: relative and the inner block has position: absolute. It is positioned in the top right corner of the container.</p>
+        <p>This way you can accurately place elements at the desired coordinates without affecting others.</p>
+
+        <div class="absolute-box">
+            I'm absolute! Positioning myself in the corner of the container with relative.
+        </div>
+    </div>
+
+    <div class="fixed-box">
+        <h2>Fixed (fixed positioning)</h2>
+        <p>Fixed is like an element stuck to the browser window, not moving when the page is scrolled. It is always in the same place relative to the viewport.</p>
+        <p>Used for menus, buttons, banners that should always be at hand.</p>
+        <p>In this example, the block is fixed in the upper right corner of the screen.</p>
+    </div>
+
+    <div class="sticky-box">
+        <h2>Sticky (sticky positioning)</h2>
+        <p>Sticky is a hybrid between relative and fixed. The element behaves as normal in the document flow, but when the page scrolls and the element reaches a given position (e.g. top: 0), it sticks to it and stays there.</p>
+        <p>It is very convenient for table caps, menus that you want to be always visible, but not permanently fixed.</p>
+        <p>As soon as other content moves forward, the sticky block can detach and move on.</p>
+    </div>
+
+    <div style="height: 1000px;"></div> 
+</body>
+<a href="index.html">Block and inline elements</a>
+<a href="index2.html">Normalize Demo</a>
+<a href="index3.html">Reset Demo</a>
+<a href="index4.html">Display & Box-sizing Demo</a>
+<a href="index5.html">Float & Clear Demo</a>
+<a href="index6.html">Overflow Demo</a>
+<a href="index7.html">Positioning Elements - Demonstration</a>
+</html>

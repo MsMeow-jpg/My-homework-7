@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <title>Overflow Demo</title>
+    <link rel="stylesheet" href="style5.css" />
+</head>
+<body>
+    <h1>Demonstrating the overflow property</h1>
+
+    <div class="container scroll">
+        <p>This text extends beyond the container, but thanks to overflow: scroll , a scroll bar appears.</p>
+        <p>More text to check scrolling...</p>  
+        <p>A little more text...</p>
+        <p>Even more text...</p>
+        <p>And more text...</p>
+    </div>
+    <div class="container hidden">
+        <p>This text also extends beyond the container, but with overflow: hidden the extra parts are hidden.</p>
+        <p>No scrolling, just cropping.</p>
+    </div>
+
+    <div class="container visible">
+        <p>With overflow: visible the content extends beyond the container and is visible.</p>
+        <p>This can disrupt the design if not controlled.</p>
+    </div>
+    <div class="container auto">
+        <p>overflow: auto adds a scrollbar only when needed.</p>
+        <p>If the content is larger than the container, scrolling will appear.</p>
+    </div>
+</body>
+<a href="index.html">Block and inline elements</a>
+<a href="index2.html">Normalize Demo</a>
+<a href="index3.html">Reset Demo</a>
+<a href="index4.html">Display & Box-sizing Demo</a>
+<a href="index5.html">Float & Clear Demo</a>
+<a href="index6.html">Overflow Demo</a>
+<a href="index7.html">Positioning Elements - Demonstration</a>
+</html>

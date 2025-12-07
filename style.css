@@ -1,0 +1,15 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.block-example {
+    background: lightblue;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.inline-example {
+    background: pink;
+    padding: 3px 6px;
+}
